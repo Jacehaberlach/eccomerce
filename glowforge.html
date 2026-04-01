@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowForge</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: #050505;
+  color: white;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 40px;
+  align-items: center;
+}
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 0 0 10px purple;
+}
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+.hero p {
+  color: #aaa;
+  font-size: 18px;
+}
+.btn {
+  margin-top: 20px;
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 8px;
+  background: linear-gradient(45deg, #7b2ff7, #f107a3);
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 15px rgba(123,47,247,0.6);
+}
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #111;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.05);
+}
+.product {
+  max-width: 450px;
+  margin: auto;
+  background: #111;
+  padding: 30px;
+  border-radius: 12px;
+}
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+.price {
+  font-size: 24px;
+  margin: 10px 0;
+}
+.badge {
+  color: #ff4d4d;
+  font-size: 14px;
+}
+.reviews p {
+  margin: 10px 0;
+}
+.footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">GlowForge</div>
+</header>
+
+<section class="hero">
+  <h1>Forge Your Ultimate Setup</h1>
+  <p>Turn your boring desk into a glowing battlestation</p>
+  <a href="#product" class="btn">Shop Now</a>
+</section>
+
+<section class="section">
+  <h2>From Basic to Legendary</h2>
+  <p>Watch your setup transform with powerful RGB lighting.</p>
+</section>
+
+<section class="section grid">
+  <div class="card">🔥 Instant Setup Upgrade</div>
+  <div class="card">🎮 Built for Gamers</div>
+  <div class="card">🌈 Custom RGB Modes</div>
+  <div class="card">⚡ Easy Installation</div>
+</section>
+
+<section id="product" class="section">
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1616587894289-86480e533129" alt="RGB Setup">
+    <h2>RGB Desk Lights</h2>
+    <p>Transform your setup instantly with vibrant lighting.</p>
+    <div class="price">$19.99</div>
+    <div class="badge">Limited stock available</div>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+</section>
+
+<section class="section reviews">
+  <h2>Customer Reviews</h2>
+  <p>⭐⭐⭐⭐⭐ “My setup looks INSANE now!”</p>
+  <p>⭐⭐⭐⭐⭐ “Best upgrade I’ve bought”</p>
+  <p>⭐⭐⭐⭐⭐ “Super easy and worth it”</p>
+</section>
+
+<section class="section">
+  <h2>Why Trust GlowForge?</h2>
+  <p>✔ 30-Day Money Back Guarantee</p>
+  <p>✔ Secure Checkout</p>
+  <p>✔ Fast Shipping</p>
+</section>
+
+<div class="footer">© 2026 GlowForge. All rights reserved.</div>
+
+</body>
+</html>
